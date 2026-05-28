@@ -1,4 +1,7 @@
 .App {
+  height: calc(100vh-128px);
+  width: 100%;
+  background-color: brown;
   text-align: center;
 }
 
